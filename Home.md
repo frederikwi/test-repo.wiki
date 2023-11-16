@@ -25,6 +25,8 @@ What about my own custom commands? can I add the line
 To the preamble of this note and have it work?
 
 $$
-\newcommand{\Ham}{\hat{H}}
 \Ham
 $$
+
+Nope!
+I have tried many things. it seems as though Github wiki simply doesn't support defining new TeX commands.
