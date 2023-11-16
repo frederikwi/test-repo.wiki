@@ -1,3 +1,5 @@
+$$\newcommand{\Ham}{\hat{H}}$$
+
 Welcome to the test-repo wiki! This wiki is created mainly for frederikwi to test the capabilities of githubs wiki-functionality.
 
 Does equations in MathJax work?
@@ -18,47 +20,11 @@ Works out of the box!
 
 What about my own custom commands? can I add the line
 
-`\newcommand{\vek}[1]{\mathbf{#1}}`
+`\newcommand{\Ham}{\hat{H}}`
 
 To the preamble of this note and have it work?
 
-\[
-\newcommand{\vek}[1]{\mathbf{#1}}
-\]
-
 $$
-\vek{X}
-$$
-
-Doesn't seem so...
-What If I just want to add a command that doesn't require arguments?
-
-$$
-\newcommand*{\Ham}{\hat{H}}
+\newcommand{\Ham}{\hat{H}}
 \Ham
-$$
-
-Nope!
-
-what about the `def` commmand?
-
-$$
-\def\Ham{{\hat{H}}
-$$
-
-$$
-\Ham
-$$
-
-window.MathJax = {
-  tex: {
-    macros: {
-      RR: "{\\bf R}",
-      bold: ["{\\bf #1}", 1]
-    }
-  }
-};
-
-$$
-\RR
 $$
